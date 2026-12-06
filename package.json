@@ -40,7 +40,7 @@
   },
   "homepage": "https://github.com/OpenZeppelin/openzeppelin-contracts-ethereum-package",
   "devDependencies": {
-    "@openzeppelin/cli": "2.5.0",
+    "@openzeppelin/cli": "2.8.2",
     "@openzeppelin/gsn-helpers": "^0.1.5",
     "@openzeppelin/gsn-provider": "^0.1.5",
     "@openzeppelin/upgrades": "2.5.0",
